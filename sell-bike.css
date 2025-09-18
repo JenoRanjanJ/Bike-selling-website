@@ -1,0 +1,731 @@
+/* Sell1 Section */
+.sell1-section {
+  width: 100%;
+  background: #fff;  /* You can change */
+  margin-top: 10px;
+}
+
+/* Container */
+.sell1-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Box */
+.sell1-box {
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Optional shadow */
+}
+
+/* Full Image */
+.sell1-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;   /* Makes image scale properly */
+  display: block;
+}
+/* ============================= */
+/* 📱 Media Queries for Sell1 */
+/* ============================= */
+
+/* Large screens (desktops ≤1200px) */
+@media (max-width: 1200px) {
+  .sell1-box {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  }
+
+  .sell1-image {
+    max-height: 600px; /* Prevent image from being too tall */
+  }
+}
+
+/* Tablets (≤992px) */
+@media (max-width: 992px) {
+  .sell1-section {
+    margin-top: 8px;
+  }
+
+  .sell1-image {
+    max-height: 500px;
+  }
+}
+
+/* Large Mobiles (≤768px) */
+@media (max-width: 768px) {
+  .sell1-section {
+    margin-top: 6px;
+  }
+
+  .sell1-container {
+    padding: 0 10px;
+  }
+
+  .sell1-image {
+    max-height: 400px;
+  }
+}
+
+/* Small Mobiles (≤480px) */
+@media (max-width: 480px) {
+  .sell1-section {
+    margin-top: 5px;
+  }
+
+  .sell1-container {
+    padding: 0 5px;
+  }
+
+  .sell1-box {
+    box-shadow: none; /* Simpler look on very small screens */
+  }
+
+  .sell1-image {
+    max-height: 280px;
+    border-radius: 6px;
+  }
+}
+/* ======================================================================================= */
+.sell2-section {
+  width: 100%;
+  background: #fff;
+  margin-top: 20px;
+  padding: 20px 0;
+}
+
+/* Outer Box */
+.sell2-box {
+  width: 98%;
+  margin: 0 auto;
+  position: relative;
+  overflow: visible;
+}
+
+/* Background Image */
+.sell2-bg-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Overlay */
+.sell2-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  padding: 30px;
+  color: white;
+}
+
+/* Heading */
+.sell2-heading {
+  font-size: 28px;
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.sell2-logo {
+  width: 250px;
+}
+
+/* Form Box */
+.sell2-form-box {
+  width: 98%;
+  height: 250px;
+  margin: 60px auto;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(1px);
+  border-radius: 10px;
+  padding: 20px;
+  color: #fff;
+  position: relative;
+  overflow: visible; /* allow dropdowns outside */
+  z-index: 10;
+  box-shadow: 
+    0 0 12px 4px rgba(0, 0, 0, 0.7),   /* outer glow */
+    inset 0 0 8px rgba(0, 0, 0, 0.2);   /* inner glow */
+}
+
+.sell2-subheading {
+  font-size: 22px;
+  margin-bottom: 20px;
+  margin-top: 30px;
+}
+
+/* Sections */
+.sell2-sections {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 15px;
+  background: #fff;
+ 
+  overflow: visible; /* allow dropdowns */
+}
+
+.sell2-section-item {
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+  padding: 20px;
+  cursor: pointer;
+  border-right: 2px solid #ccc;
+  color: #000;
+  position: relative;
+}
+
+.sell2-section-item:last-child {
+  border-right: none;
+}
+
+.sell2-section-item:hover {
+  color: #07435C;
+}
+
+.sell2-section-item.active {
+  background: #f0f0f0;
+  border: none;
+  border-radius: 20px;
+}
+
+/* Dropdown */
+.sell2-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;
+  background: #fff;
+  border: 3px solid #07435C;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: left;
+  z-index: 9999; /* now appears above everything */
+}
+
+.sell2-dropdown.active {
+  display: block;
+}
+
+.sell2-search {
+  width: 98%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.sell2-option-title {
+  font-weight: bold;
+  margin: 5px 0;
+  color: #07435C;
+}
+
+.sell2-option {
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.sell2-option:hover {
+  color: #07435C;
+}
+
+/* Bottom Box */
+.sell2-bottom-box {
+  width: 40%;
+  margin: 120px auto 0;
+  background:rgba(255, 255, 255, 0.801);
+  backdrop-filter: blur(2px);
+  padding: 3px;
+  font-size: 20px;
+  color: #000;
+  position: relative;
+  font-weight: bold;
+  z-index: 1; 
+   box-shadow: 
+    0 0 12px 4px rgba(255, 255, 255, 0.973),   /* outer glow */
+    inset 0 0 8px rgba(255, 255, 255, 0.562);/* ensures dropdowns appear above it */
+}
+
+.sell2-link {
+  color: #07435C;
+  font-weight: bold;
+  margin-left: 10px;
+}
+/* 📱 Small devices (max-width: 576px) */
+@media (max-width: 576px) {
+  .sell2-heading {
+    font-size: 20px;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .sell2-logo {
+    width: 150px;
+  }
+
+  .sell2-form-box {
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .sell2-sections {
+    flex-direction: column;
+  }
+
+  .sell2-section-item {
+    border-right: none;
+    border-bottom: 2px solid #ccc;
+    padding: 12px;
+  }
+
+  .sell2-section-item:last-child {
+    border-bottom: none;
+  }
+
+  .sell2-bottom-box {
+    width: 90%;
+    font-size: 16px;
+    margin: 40px auto 0;
+  }
+}
+
+/* 📲 Medium devices (tablets, max-width: 768px) */
+@media (max-width: 768px) {
+  .sell2-heading {
+    font-size: 24px;
+  }
+
+  .sell2-logo {
+    width: 200px;
+  }
+
+  .sell2-form-box {
+    width: 95%;
+    height: auto;
+    margin: 40px auto;
+  }
+
+  .sell2-sections {
+    flex-direction: column;
+  }
+
+  .sell2-section-item {
+    padding: 15px;
+    border-right: none;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .sell2-bottom-box {
+    width: 70%;
+    font-size: 18px;
+  }
+}
+
+/* 💻 Large devices (laptops/desktops, max-width: 992px) */
+@media (max-width: 992px) {
+  .sell2-heading {
+    font-size: 26px;
+  }
+
+  .sell2-logo {
+    width: 220px;
+  }
+
+  .sell2-form-box {
+    width: 90%;
+  }
+
+  .sell2-bottom-box {
+    width: 60%;
+  }
+}
+
+/* 🖥️ Extra large screens (max-width: 1200px) */
+@media (max-width: 1200px) {
+  .sell2-heading {
+    font-size: 28px;
+  }
+
+  .sell2-form-box {
+    width: 85%;
+  }
+
+  .sell2-bottom-box {
+    width: 50%;
+  }
+}
+/* ========================================================================== */
+/* Container */
+.sell3-container {
+  background: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.sell3-heading {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+/* Flex row for boxes + separators */
+.sell3-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Box styling */
+.sell3-box {
+  flex: 1; /* equal width */
+  max-width: 100%;
+  text-align: center;
+}
+
+/* Image */
+.sell3-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+/* Subheading */
+.sell3-subheading {
+  margin-top: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color:black;
+}
+
+/* Separator styling */
+.sell3-separator {
+  margin: auto 0;
+  font-size: 48px;
+  font-weight: bold;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0; /* prevent separator from stretching */
+}
+/* Tablets (≤ 992px) */
+@media (max-width: 992px) {
+  .sell3-heading {
+    font-size: 24px;
+  }
+
+  .sell3-subheading {
+    font-size: 16px;
+  }
+
+  .sell3-separator {
+    font-size: 36px;
+  }
+}
+
+/* Small Tablets / Large Phones (≤ 768px) */
+@media (max-width: 768px) {
+  .sell3-row {
+    gap: 15px;
+  }
+
+  .sell3-heading {
+    font-size: 22px;
+  }
+
+  .sell3-subheading {
+    font-size: 15px;
+  }
+
+  .sell3-separator {
+    font-size: 28px;
+  }
+}
+
+/* Mobile (≤ 576px) → Stack vertically, hide separators */
+@media (max-width: 576px) {
+  .sell3-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .sell3-box {
+    width: 90%;
+  }
+
+  .sell3-separator {
+    display: none;
+  }
+
+  .sell3-heading {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .sell3-subheading {
+    font-size: 14px;
+  }
+}
+/* ================================================================ */
+.footer7-container {
+  background-color: #07435C;
+  padding: 20px 20px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.footer7-wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Override default flex rule */
+.footer7-section {
+  flex: 0 0 auto;   /* disable auto equal growth */
+}
+
+/* Section widths */
+.footer7-section.section1 {
+  width: 25%; /* adjust as needed */
+}
+
+.footer7-section.section2 {
+  width: 35%; /* wider */
+}
+
+.footer7-section.section3 {
+  width: 25%;
+}
+
+.footer7-section.section4 {
+  width: 10%; /* narrower */
+  min-width:100px;
+}
+
+.footer7-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between text and icons */
+  margin-top: 15px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  color: #fff;
+  margin: 0;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 8px;
+}
+
+.footer7-socials a img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s;
+  border-radius:50%;
+}
+
+/* Hover effect */
+.footer7-socials a img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* Section 1 - Logo & Socials */
+.footer7-logo {
+  width: 380px;
+  margin-bottom: 20px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer7-socials a {
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s;
+}
+
+.footer7-socials a:hover {
+  color: #bafd02;
+  transform: scale(1.2);
+}
+
+/* Section 2 - Links */
+.footer7-links a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.footer7-links a:hover {
+  color: #bafd02;
+}
+
+/* Section 3 - Bikes */
+.footer7-main-link {
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.footer7-main-link:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.footer7-bike-list a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+  font-size: 20px;
+}
+
+.footer7-bike-list a:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer7-bike-image {
+  width: 250px;
+  height: auto;
+}
+
+/* Section 4 - Contact */
+.footer7-contact p {
+  margin: 10px 0;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer7-contact i {
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    text-align: left;
+  }
+}
+/* ========================= */
+/* Responsive Footer Layout  */
+/* ========================= */
+
+/* Large Tablets and Small Laptops */
+@media (max-width: 1200px) {
+  .footer7-section.section1 { width: 30%; }
+  .footer7-section.section2 { width: 30%; }
+  .footer7-section.section3 { width: 30%; }
+  .footer7-section.section4 { width: 10%; }
+  .footer7-logo { width: 300px; }
+  .footer7-bike-image { width: 200px; }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .footer7-section {
+    width: 100% !important;
+    text-align: left;
+  }
+  .footer7-logo { width: 250px; }
+  .footer7-bike-image { width: 180px; }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+  .footer7-container {
+    padding: 15px;
+  }
+  .footer7-title {
+    font-size: 18px;
+  }
+  .footer7-links a,
+  .footer7-bike-list a,
+  .footer7-main-link,
+  .footer7-contact p {
+    font-size: 16px;
+  }
+  .footer7-socials a img {
+    width: 40px;
+    height: 40px;
+  }
+  .footer7-bike-image {
+    width: 150px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+  .footer7-wrapper {
+    gap: 20px;
+  }
+  .footer7-logo {
+    width: 200px;
+  }
+  .footer7-socials {
+    gap: 10px;
+  }
+  .footer7-socials a img {
+    width: 36px;
+    height: 36px;
+  }
+  .footer7-contact p {
+    font-size: 14px;
+  }
+}

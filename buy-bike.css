@@ -1,0 +1,544 @@
+/* Main container */
+    .buybike1-container {
+     margin-top: 10px;
+      display: flex;
+      background: #fff;
+      margin-bottom: 20px;
+    }
+
+    /* Left filter */
+    .buybike1-left {
+      width: 20%;
+      padding: 20px 10px;
+    }
+
+    .buybike1-filter-box {
+      background:rgb(209, 244, 255);
+      border-radius: 0px;
+      padding: 15px;
+      
+    }
+
+    .buybike1-filter-heading {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #07435C;
+    }
+
+    .buybike1-line {
+      width: 95%;
+      margin: 20px auto;
+      border-bottom: 1px solid black;
+    }
+
+    /* Accordion */
+    .buybike1-accordion {
+      margin-bottom: 15px;
+    }
+
+    .buybike1-accordion-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .buybike1-accordion-content {
+      display: none;
+      margin-top: 10px;
+    }
+
+    /* Budget input */
+    .buybike1-budget-inputs {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .buybike1-input {
+      width: 45%;
+      padding: 5px;
+      text-align: center;
+      border: 1px solid white;
+      border-radius: 5px;
+      background: #fff;
+      color: #07435C;
+    }
+
+    /* Range slider */
+    .buybike1-slider-container {
+      position: relative;
+      width: 100%;
+    }
+
+    .buybike1-slider {
+      width: 100%;
+    }
+
+    .buybike1-slider-labels {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 5px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    /* Checklists */
+    .buybike1-checklist {
+      margin-top: 10px;
+    }
+
+    .buybike1-checklist label {
+      display: block;
+      margin-bottom: 5px;
+      cursor: pointer;
+    }
+
+    /* Right content */
+    .buybike1-right {
+      width: 80%;
+      padding: 20px;
+    }
+
+    .buybike1-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .buybike1-sort-box {
+    font-weight: bold;
+      width: 250px;
+      border: 1px solid #07435C;
+      padding: 8px 12px;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      position: relative;
+      background: #fff;
+    }
+
+    .buybike1-sort-dropdown {
+        font-weight: bold;
+      display: none;
+      position: absolute;
+      top: 40px;
+      right: 0;
+      width: 250px;
+      background:rgb(209, 244, 255);
+      border: 1px solid #07435C;
+      border-radius: 15px;
+      padding: 10px;
+      z-index: 999;
+    }
+
+    .buybike1-sort-dropdown div {
+      padding: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .buybike1-sort-dropdown div:hover {
+      background: #fff;
+      border-radius: 15px;
+    }
+
+    /* Bike cards grid */
+    .buybike1-bike-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .buybike1-bike-card {
+    height: 500px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      background: #E1FFFE;
+      display: flex;
+      flex-direction: column;
+    }
+    .buybike1-icon{
+        width: 30px;
+        height: 30px;
+    }
+    .lowerbox-text{
+        font-size: 19px;
+        font-weight: bold;
+    }
+.sort{
+    margin-left: 390px;
+}
+    .buybike1-bike-img {
+      flex: 1;
+    }
+
+    .buybike1-bike-img img {
+      width: 100%;
+      height: 250px;
+      object-fit:fill;
+    }
+
+    .buybike1-bike-details {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .buybike1-bike-title {
+      font-size: 25px;
+      font-weight: bold;
+      text-align: center;
+      color: #07435C;
+      margin-bottom: 20px;
+    }
+
+    .buybike1-bike-price {
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+  /* ============================= */
+/* 📱 Mobile First Responsiveness */
+/* ============================= */
+
+/* Tablets & small laptops (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .buybike1-container {
+    flex-direction: column;
+  }
+
+  .buybike1-left {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .buybike1-right {
+    width: 100%;
+  }
+
+  .buybike1-bike-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sort {
+    margin-left: 0;
+  }
+}
+
+/* Large mobiles (max-width: 768px) */
+@media (max-width: 768px) {
+  .buybike1-bike-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .buybike1-topbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .buybike1-sort-box {
+    width: 100%;
+  }
+
+  .buybike1-bike-title {
+    font-size: 20px;
+  }
+
+  .buybike1-bike-price {
+    font-size: 16px;
+  }
+}
+
+/* Small mobiles (max-width: 480px) */
+@media (max-width: 480px) {
+  .buybike1-filter-box {
+    padding: 10px;
+  }
+
+  .buybike1-filter-heading {
+    font-size: 16px;
+  }
+
+  .buybike1-input {
+    font-size: 12px;
+    padding: 4px;
+  }
+
+  .buybike1-bike-card {
+    height: auto;
+  }
+
+  .buybike1-bike-img img {
+    height: 200px;
+  }
+
+  .buybike1-bike-title {
+    font-size: 18px;
+  }
+
+  .buybike1-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .lowerbox-text {
+    font-size: 16px;
+  }
+}
+/* ================================================================ */
+.footer7-container {
+  background-color: #07435C;
+  padding: 20px 20px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.footer7-wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Override default flex rule */
+.footer7-section {
+  flex: 0 0 auto;   /* disable auto equal growth */
+}
+
+/* Section widths */
+.footer7-section.section1 {
+  width: 25%; /* adjust as needed */
+}
+
+.footer7-section.section2 {
+  width: 35%; /* wider */
+}
+
+.footer7-section.section3 {
+  width: 25%;
+}
+
+.footer7-section.section4 {
+  width: 10%; /* narrower */
+  min-width:100px;
+}
+
+.footer7-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between text and icons */
+  margin-top: 15px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  color: #fff;
+  margin: 0;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 8px;
+}
+
+.footer7-socials a img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s;
+  border-radius:50%;
+}
+
+/* Hover effect */
+.footer7-socials a img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* Section 1 - Logo & Socials */
+.footer7-logo {
+  width: 380px;
+  margin-bottom: 20px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer7-socials a {
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s;
+}
+
+.footer7-socials a:hover {
+  color: #bafd02;
+  transform: scale(1.2);
+}
+
+/* Section 2 - Links */
+.footer7-links a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.footer7-links a:hover {
+  color: #bafd02;
+}
+
+/* Section 3 - Bikes */
+.footer7-main-link {
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.footer7-main-link:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.footer7-bike-list a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+  font-size: 20px;
+}
+
+.footer7-bike-list a:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer7-bike-image {
+  width: 250px;
+  height: auto;
+}
+
+/* Section 4 - Contact */
+.footer7-contact p {
+  margin: 10px 0;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer7-contact i {
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    text-align: left;
+  }
+}
+/* ========================= */
+/* Responsive Footer Layout  */
+/* ========================= */
+
+/* Large Tablets and Small Laptops */
+@media (max-width: 1200px) {
+  .footer7-section.section1 { width: 30%; }
+  .footer7-section.section2 { width: 30%; }
+  .footer7-section.section3 { width: 30%; }
+  .footer7-section.section4 { width: 10%; }
+  .footer7-logo { width: 300px; }
+  .footer7-bike-image { width: 200px; }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .footer7-section {
+    width: 100% !important;
+    text-align: left;
+  }
+  .footer7-logo { width: 250px; }
+  .footer7-bike-image { width: 180px; }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+  .footer7-container {
+    padding: 15px;
+  }
+  .footer7-title {
+    font-size: 18px;
+  }
+  .footer7-links a,
+  .footer7-bike-list a,
+  .footer7-main-link,
+  .footer7-contact p {
+    font-size: 16px;
+  }
+  .footer7-socials a img {
+    width: 40px;
+    height: 40px;
+  }
+  .footer7-bike-image {
+    width: 150px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+  .footer7-wrapper {
+    gap: 20px;
+  }
+  .footer7-logo {
+    width: 200px;
+  }
+  .footer7-socials {
+    gap: 10px;
+  }
+  .footer7-socials a img {
+    width: 36px;
+    height: 36px;
+  }
+  .footer7-contact p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,431 @@
+/* Main Container */
+.log1-container {
+  margin-top: 10px;
+  display: flex;
+  background: #fff;
+  padding: 20px 20px;
+  font-family: Arial, sans-serif;
+  gap: 20px;
+}
+
+/* Left Side */
+.log1-left {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.log1-image-box {
+  width: 95%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.log1-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right Side */
+.log1-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.log1-heading {
+  font-size: 32px;
+  color: #07435C;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Form Box */
+.log1-form-box {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.log1-label {
+  font-size: 16px;
+  color: #07435C;
+  margin-bottom: 5px;
+}
+
+.log1-input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  background: #07435C;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.log1-input::placeholder {
+  color: #fff;
+}
+
+/* Forgot Password */
+.log1-forgot {
+  text-align: right;
+  margin: 0;
+}
+
+.log1-forgot-link {
+  color: #07435C;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.log1-forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.log1-button {
+  display: inline-block;
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  background: #07435C;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 15px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.log1-button:hover {
+  background: #052d41;
+}
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .log1-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+  }
+
+  .log1-left,
+  .log1-right {
+    width: 100%;
+  }
+
+  .log1-image-box {
+    width: 100%;
+    max-height: 350px;
+  }
+
+  .log1-heading {
+    font-size: 28px;
+    margin-top: 20px;
+  }
+
+  .log1-form-box {
+    width: 90%;
+  }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+  .log1-heading {
+    font-size: 24px;
+  }
+
+  .log1-input {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .log1-button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .log1-forgot-link {
+    font-size: 13px;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .log1-container {
+    padding: 15px 10px;
+    gap: 15px;
+  }
+
+  .log1-heading {
+    font-size: 22px;
+  }
+
+  .log1-form-box {
+    width: 100%;
+  }
+
+  .log1-input {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .log1-button {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
+/* ================================================================ */
+.footer7-container {
+  background-color: #07435C;
+  padding: 20px 20px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.footer7-wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Override default flex rule */
+.footer7-section {
+  flex: 0 0 auto;   /* disable auto equal growth */
+}
+
+/* Section widths */
+.footer7-section.section1 {
+  width: 25%; /* adjust as needed */
+}
+
+.footer7-section.section2 {
+  width: 35%; /* wider */
+}
+
+.footer7-section.section3 {
+  width: 25%;
+}
+
+.footer7-section.section4 {
+  width: 10%; /* narrower */
+  min-width:100px;
+}
+
+.footer7-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between text and icons */
+  margin-top: 15px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  color: #fff;
+  margin: 0;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 8px;
+}
+
+.footer7-socials a img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s;
+  border-radius:50%;
+}
+
+/* Hover effect */
+.footer7-socials a img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* Section 1 - Logo & Socials */
+.footer7-logo {
+  width: 380px;
+  margin-bottom: 20px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer7-socials a {
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s;
+}
+
+.footer7-socials a:hover {
+  color: #bafd02;
+  transform: scale(1.2);
+}
+
+/* Section 2 - Links */
+.footer7-links a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.footer7-links a:hover {
+  color: #bafd02;
+}
+
+/* Section 3 - Bikes */
+.footer7-main-link {
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.footer7-main-link:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.footer7-bike-list a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+  font-size: 20px;
+}
+
+.footer7-bike-list a:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer7-bike-image {
+  width: 250px;
+  height: auto;
+}
+
+/* Section 4 - Contact */
+.footer7-contact p {
+  margin: 10px 0;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer7-contact i {
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    text-align: left;
+  }
+}
+/* ========================= */
+/* Responsive Footer Layout  */
+/* ========================= */
+
+/* Large Tablets and Small Laptops */
+@media (max-width: 1200px) {
+  .footer7-section.section1 { width: 30%; }
+  .footer7-section.section2 { width: 30%; }
+  .footer7-section.section3 { width: 30%; }
+  .footer7-section.section4 { width: 10%; }
+  .footer7-logo { width: 300px; }
+  .footer7-bike-image { width: 200px; }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .footer7-section {
+    width: 100% !important;
+    text-align: left;
+  }
+  .footer7-logo { width: 250px; }
+  .footer7-bike-image { width: 180px; }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+  .footer7-container {
+    padding: 15px;
+  }
+  .footer7-title {
+    font-size: 18px;
+  }
+  .footer7-links a,
+  .footer7-bike-list a,
+  .footer7-main-link,
+  .footer7-contact p {
+    font-size: 16px;
+  }
+  .footer7-socials a img {
+    width: 40px;
+    height: 40px;
+  }
+  .footer7-bike-image {
+    width: 150px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+  .footer7-wrapper {
+    gap: 20px;
+  }
+  .footer7-logo {
+    width: 200px;
+  }
+  .footer7-socials {
+    gap: 10px;
+  }
+  .footer7-socials a img {
+    width: 36px;
+    height: 36px;
+  }
+  .footer7-contact p {
+    font-size: 14px;
+  }
+}

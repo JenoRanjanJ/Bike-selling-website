@@ -1,0 +1,478 @@
+/* Main Container */
+.contact1-container {
+  background: #fff;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.contact1-heading {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #07435C;
+  margin-bottom: 30px;
+}
+
+/* Layout */
+.contact1-content {
+  display: flex;
+  gap: 20px;
+}
+
+/* Left Section (Form) */
+.contact1-left {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs */
+.contact1-input {
+  width: 95%;
+  padding: 10px;
+  font-weight: bold;
+  border: 1px solid #000;
+  border-radius: 10px;
+  color: black;
+}
+
+.contact1-input::placeholder{
+    color: black;
+}
+/* Dropdown */
+.contact1-dropdown {
+  position: relative;
+  width: 95%;
+}
+
+.contact1-dropdown-header {
+  background: rgb(235, 235, 235);
+  border: 1px solid #000;
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.contact1-dropdown-list {
+  position: absolute;
+  top: 100%;
+  left:30px;
+  width: 50%;
+  background: #fff;
+  border-radius: 6px;
+  margin-top: 5px;
+  display: none;
+  z-index: 999;
+}
+
+.contact1-dropdown-list div {
+  padding: 10px;
+  font-weight: bold;
+  color: #000;
+  cursor: pointer;
+}
+
+.contact1-dropdown-list div:hover {
+  background: #f0f0f0;
+}
+
+/* Show dropdown on toggle */
+.contact1-dropdown.active .contact1-dropdown-list {
+  display: block;
+}
+
+/* Textarea */
+.contact1-textarea {
+  width: 95%;
+  height: 150px;
+  padding: 10px;
+  border: 1px solid #000;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.contact1-textarea::placeholder{
+    color: black;
+    font-weight: bold;
+}
+/* Button */
+.contact1-button {
+  width: 150px;
+  padding: 10px;
+  background: #07435C;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align:center;
+}
+
+.contact1-button:hover {
+  background: #052d41;
+}
+
+/* Right Section */
+.contact1-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Image */
+.contact1-image-box {
+  height: 70%;
+  overflow: hidden;
+}
+
+.contact1-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Address Info */
+.contact1-info {
+  height: 30%;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.contact1-info i {
+  margin-right: 8px;
+  color: #000;
+}
+/* Tablets (≤ 1024px) */
+@media (max-width: 1024px) {
+  .contact1-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact1-left,
+  .contact1-right {
+    width: 100%;
+  }
+
+  .contact1-heading {
+    font-size: 28px;
+  }
+
+  .contact1-input,
+  .contact1-textarea,
+  .contact1-dropdown {
+    width: 100%;
+  }
+
+  .contact1-dropdown-list {
+    left: 0; /* align under header */
+    width: 100%;
+  }
+}
+
+/* Mobile Large (≤ 768px) */
+@media (max-width: 768px) {
+  .contact1-heading {
+    font-size: 24px;
+  }
+
+  .contact1-textarea {
+    height: 120px;
+  }
+
+  .contact1-info {
+    font-size: 14px;
+  }
+
+  .contact1-image-box {
+    height: auto;
+  }
+
+  .contact1-image {
+    height: auto;
+    max-height: 300px;
+  }
+}
+
+/* Mobile Small (≤ 480px) */
+@media (max-width: 480px) {
+  .contact1-container {
+    padding: 20px 10px;
+  }
+
+  .contact1-heading {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .contact1-input,
+  .contact1-textarea,
+  .contact1-dropdown {
+    font-size: 14px;
+  }
+
+  .contact1-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .contact1-info {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
+/* ================================================================ */
+.footer7-container {
+  background-color: #07435C;
+  padding: 20px 20px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.footer7-wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Override default flex rule */
+.footer7-section {
+  flex: 0 0 auto;   /* disable auto equal growth */
+}
+
+/* Section widths */
+.footer7-section.section1 {
+  width: 25%; /* adjust as needed */
+}
+
+.footer7-section.section2 {
+  width: 35%; /* wider */
+}
+
+.footer7-section.section3 {
+  width: 25%;
+}
+
+.footer7-section.section4 {
+  width: 10%; /* narrower */
+  min-width:100px;
+}
+
+.footer7-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between text and icons */
+  margin-top: 15px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  color: #fff;
+  margin: 0;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 8px;
+}
+
+.footer7-socials a img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s;
+  border-radius:50%;
+}
+
+/* Hover effect */
+.footer7-socials a img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* Section 1 - Logo & Socials */
+.footer7-logo {
+  width: 380px;
+  margin-bottom: 20px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer7-socials a {
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s;
+}
+
+.footer7-socials a:hover {
+  color: #bafd02;
+  transform: scale(1.2);
+}
+
+/* Section 2 - Links */
+.footer7-links a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.footer7-links a:hover {
+  color: #bafd02;
+}
+
+/* Section 3 - Bikes */
+.footer7-main-link {
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.footer7-main-link:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.footer7-bike-list a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+  font-size: 20px;
+}
+
+.footer7-bike-list a:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer7-bike-image {
+  width: 250px;
+  height: auto;
+}
+
+/* Section 4 - Contact */
+.footer7-contact p {
+  margin: 10px 0;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer7-contact i {
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    text-align: left;
+  }
+}
+/* ========================= */
+/* Responsive Footer Layout  */
+/* ========================= */
+
+/* Large Tablets and Small Laptops */
+@media (max-width: 1200px) {
+  .footer7-section.section1 { width: 30%; }
+  .footer7-section.section2 { width: 30%; }
+  .footer7-section.section3 { width: 30%; }
+  .footer7-section.section4 { width: 10%; }
+  .footer7-logo { width: 300px; }
+  .footer7-bike-image { width: 200px; }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .footer7-section {
+    width: 100% !important;
+    text-align: left;
+  }
+  .footer7-logo { width: 250px; }
+  .footer7-bike-image { width: 180px; }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+  .footer7-container {
+    padding: 15px;
+  }
+  .footer7-title {
+    font-size: 18px;
+  }
+  .footer7-links a,
+  .footer7-bike-list a,
+  .footer7-main-link,
+  .footer7-contact p {
+    font-size: 16px;
+  }
+  .footer7-socials a img {
+    width: 40px;
+    height: 40px;
+  }
+  .footer7-bike-image {
+    width: 150px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+  .footer7-wrapper {
+    gap: 20px;
+  }
+  .footer7-logo {
+    width: 200px;
+  }
+  .footer7-socials {
+    gap: 10px;
+  }
+  .footer7-socials a img {
+    width: 36px;
+    height: 36px;
+  }
+  .footer7-contact p {
+    font-size: 14px;
+  }
+}

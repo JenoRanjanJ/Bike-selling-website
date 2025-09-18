@@ -1,0 +1,924 @@
+/* Main container */
+.order-bike1 {
+  display: flex;
+  background: #ffffff;
+  padding: 20px;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* Left Section */
+.order-bike1-left {
+  width: 60%;
+}
+
+.order-bike1-main-img {
+  width: 95%;
+  margin-bottom: 15px;
+}
+
+.order-bike1-main-img img {
+  width: 100%;
+  border-radius: 20px;
+  display: block;
+}
+
+.order-bike1-thumbnails {
+  width: 95%;
+  background: #E1FFFE;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.order-bike1-thumb {
+  flex: 1;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   border-radius: 15px;
+}
+
+.order-bike1-thumb img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+/* Right Section */
+.order-bike1-right {
+  width: 40%;
+}
+
+.order-bike1-details {
+  width: 100%;
+  height: 80%;
+  border: 1px solid #07435C;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* Title */
+.order-bike1-title {
+  color: #07435C;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+/* Subheading with icon */
+.order-bike1-subheading {
+    font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.order-bike1-subheading img {
+  width: 30px;
+  height: 30px;
+}
+
+/* Location with icon */
+.order-bike1-location {
+    font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 35px;
+}
+
+.order-bike1-location img {
+  width: 30px;
+  height: 40px;
+}
+
+/* Book Test Ride Box */
+.order-bike1-book-box {
+  width: 95%;
+  margin: 0 auto 20px auto;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  background: linear-gradient(to bottom, #135f5b, #0d8a83, #1eb4aa);
+  color:black;
+}
+
+.order-bike1-book-box h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.order-bike1-book-box p {
+  font-size: 18px;
+}
+
+/* Interested text */
+.order-bike1-interest {
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+/* Buy Now Button */
+.order-bike1-btn-box {
+  text-align: center;
+}
+
+.order-bike1-btn {
+  width: 200px;
+  padding: 8px 0;
+  background: #0e5f81;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.order-bike1-btn:hover {
+  background: #052f42;
+}
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .order-bike1 {
+    gap: 15px;
+  }
+
+  .order-bike1-left {
+    width: 55%;
+  }
+
+  .order-bike1-right {
+    width: 45%;
+  }
+
+  .order-bike1-title {
+    font-size: 24px;
+  }
+
+  .order-bike1-subheading,
+  .order-bike1-location {
+    font-size: 18px;
+  }
+
+  .order-bike1-book-box h3 {
+    font-size: 18px;
+  }
+
+  .order-bike1-book-box p {
+    font-size: 14px;
+  }
+}
+
+/* Mobile Landscape (max-width: 768px) */
+@media (max-width: 768px) {
+  .order-bike1 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .order-bike1-left,
+  .order-bike1-right {
+    width: 100%;
+  }
+
+  .order-bike1-main-img,
+  .order-bike1-thumbnails {
+    width: 100%;
+  }
+
+  .order-bike1-title {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .order-bike1-subheading,
+  .order-bike1-location {
+    font-size: 16px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .order-bike1-book-box {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .order-bike1-interest {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .order-bike1-btn {
+    width: 180px;
+    padding: 10px 0;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .order-bike1 {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .order-bike1-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .order-bike1-subheading,
+  .order-bike1-location {
+    font-size: 14px;
+    gap: 5px;
+  }
+
+  .order-bike1-subheading img,
+  .order-bike1-location img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .order-bike1-book-box {
+    padding: 15px;
+  }
+
+  .order-bike1-book-box h3 {
+    font-size: 16px;
+  }
+
+  .order-bike1-book-box p {
+    font-size: 12px;
+  }
+
+  .order-bike1-btn {
+    width: 150px;
+    font-size: 14px;
+  }
+}
+/* ============================================================================== */
+/* Main container */
+.order-bike2 {
+  background: #ffffff;
+  padding: 20px;
+}
+
+/* Inner box */
+.order-bike2-box {
+  width: 98%;
+  margin: 0 auto;
+  border: 1px solid #07435C;
+  box-shadow: 4px 4px 10px rgba(7, 67, 92, 5);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/* Heading */
+.order-bike2-heading {
+  font-size: 24px;
+  font-weight: bold;
+  color:black;
+  margin-bottom: 20px;
+}
+
+/* Sections container */
+.order-bike2-sections {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* Each section */
+.order-bike2-section {
+  flex: 1;
+  padding: 15px;
+  transition: background 0.3s ease;
+}
+
+.order-bike2-section:hover {
+  background:lightgray;
+  border-radius: 20px;
+}
+
+/* Rows */
+.order-bike2-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.order-bike2-label {
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.order-bike2-value {
+  color: #07435C;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Line under each row */
+.order-bike2-section hr {
+  border: none;
+  border-top: 1px solid #000;
+  margin: 0 0 8px 0;
+}
+/* Tablet (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .order-bike2-heading {
+    font-size: 22px;
+  }
+
+  .order-bike2-label,
+  .order-bike2-value {
+    font-size: 15px;
+  }
+
+  .order-bike2-sections {
+    gap: 10px;
+  }
+}
+
+/* Mobile Landscape (max-width: 768px) */
+@media (max-width: 768px) {
+  .order-bike2-sections {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .order-bike2-section {
+    flex: 1 1 calc(50% - 20px); /* 2 sections per row */
+    border-radius: 15px;
+  }
+
+  .order-bike2-heading {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .order-bike2-row {
+    padding: 8px 0;
+  }
+
+  .order-bike2-label,
+  .order-bike2-value {
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .order-bike2-box {
+    padding: 15px;
+  }
+
+  .order-bike2-sections {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .order-bike2-section {
+    flex: 1 1 100%; /* full width */
+    padding: 12px;
+  }
+
+  .order-bike2-heading {
+    font-size: 18px;
+  }
+
+  .order-bike2-label,
+  .order-bike2-value {
+    font-size: 13px;
+  }
+}
+/* ========================================================================== */
+/* Main Container */
+.bike-order3 {
+  background: #ffffff;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Heading */
+.bike-order3-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+/* Steps Layout */
+.bike-order3-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
+/* Each Step */
+.bike-order3-step {
+  text-align: center;
+  max-width: 250px;
+}
+
+/* White Box for Images */
+.bike-order3-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.bike-order3-box img {
+  width:280px;
+  height:280px;
+  border-radius: 8px;
+}
+
+/* Text under each step */
+.bike-order3-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Arrow */
+.bike-order3-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .bike-order3-heading {
+    font-size: 22px;
+  }
+
+  .bike-order3-steps {
+    gap: 30px;
+  }
+
+  .bike-order3-box img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .bike-order3-text {
+    font-size: 20px;
+  }
+}
+
+/* Small Tablets & Large Phones (≤768px) */
+@media (max-width: 768px) {
+  .bike-order3-heading {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .bike-order3-steps {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .bike-order3-box img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .bike-order3-text {
+    font-size: 18px;
+  }
+
+  /* Rotate arrow down for stacked layout */
+  .bike-order3-arrow svg {
+    transform: rotate(90deg);
+    width: 40px;
+    height: 80px;
+  }
+}
+
+/* Small Phones (≤480px) */
+@media (max-width: 480px) {
+  .bike-order3-heading {
+    font-size: 18px;
+  }
+
+  .bike-order3-box {
+    padding: 10px;
+  }
+
+  .bike-order3-box img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .bike-order3-text {
+    font-size: 16px;
+  }
+
+  /* Make arrow smaller for mobile */
+  .bike-order3-arrow svg {
+    width: 30px;
+    height: 60px;
+  }
+}
+/* ========================================================================= */
+/* Main container */
+.orderbike4 {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+/* Inner box */
+.orderbike4-box {
+  width: 98%;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #07435C;
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px rgba(7, 67, 92, 0.3);
+  padding: 25px;
+}
+
+/* Heading */
+.orderbike4-heading {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 25px;
+}
+
+/* Top Sections - 7 equal */
+.orderbike4-top-sections {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Bottom Sections - same width as top, aligned at start */
+.orderbike4-bottom-sections {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+  justify-content: start;
+}
+
+/* Section box */
+.orderbike4-section {
+  text-align: center;
+  padding: 15px 10px;
+  border-radius: 12px;
+}
+
+/* Labels */
+.orderbike4-label {
+  font-size: 18px;
+  font-weight:bold;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+/* Values */
+.orderbike4-value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #07435C;
+}
+/* Large tablets (≤1200px) */
+@media (max-width: 1200px) {
+  .orderbike4-top-sections,
+  .orderbike4-bottom-sections {
+    grid-template-columns: repeat(4, 1fr); /* 4 per row */
+  }
+
+  .orderbike4-heading {
+    font-size: 22px;
+  }
+
+  .orderbike4-label,
+  .orderbike4-value {
+    font-size: 16px;
+  }
+}
+
+/* Tablets (≤992px) */
+@media (max-width: 992px) {
+  .orderbike4-top-sections,
+  .orderbike4-bottom-sections {
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  }
+
+  .orderbike4-box {
+    padding: 20px;
+  }
+
+  .orderbike4-heading {
+    font-size: 20px;
+  }
+
+  .orderbike4-label,
+  .orderbike4-value {
+    font-size: 15px;
+  }
+}
+
+/* Small tablets & large phones (≤768px) */
+@media (max-width: 768px) {
+  .orderbike4-top-sections,
+  .orderbike4-bottom-sections {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row */
+  }
+
+  .orderbike4-heading {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .orderbike4-section {
+    padding: 12px 8px;
+  }
+
+  .orderbike4-label,
+  .orderbike4-value {
+    font-size: 14px;
+  }
+}
+
+/* Small phones (≤480px) */
+@media (max-width: 480px) {
+  .orderbike4-top-sections,
+  .orderbike4-bottom-sections {
+    grid-template-columns: 1fr; /* Stack vertically */
+  }
+
+  .orderbike4-heading {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .orderbike4-section {
+    padding: 10px;
+  }
+
+  .orderbike4-label,
+  .orderbike4-value {
+    font-size: 13px;
+  }
+}
+/* ================================================================ */
+.footer7-container {
+  background-color: #07435C;
+  padding: 20px 20px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.footer7-wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Override default flex rule */
+.footer7-section {
+  flex: 0 0 auto;   /* disable auto equal growth */
+}
+
+/* Section widths */
+.footer7-section.section1 {
+  width: 25%; /* adjust as needed */
+}
+
+.footer7-section.section2 {
+  width: 35%; /* wider */
+}
+
+.footer7-section.section3 {
+  width: 25%;
+}
+
+.footer7-section.section4 {
+  width: 10%; /* narrower */
+  min-width:100px;
+}
+
+.footer7-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between text and icons */
+  margin-top: 15px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  color: #fff;
+  margin: 0;
+  white-space: nowrap;
+  margin-top: 20px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 8px;
+}
+
+.footer7-socials a img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s;
+  border-radius:50%;
+}
+
+/* Hover effect */
+.footer7-socials a img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* Section 1 - Logo & Socials */
+.footer7-logo {
+  width: 380px;
+  margin-bottom: 20px;
+}
+
+.footer7-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer7-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.footer7-socials a {
+  font-size: 22px;
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s;
+}
+
+.footer7-socials a:hover {
+  color: #bafd02;
+  transform: scale(1.2);
+}
+
+/* Section 2 - Links */
+.footer7-links a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.footer7-links a:hover {
+  color: #bafd02;
+}
+
+/* Section 3 - Bikes */
+.footer7-main-link {
+  display: block;
+  font-size: 20px;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.footer7-main-link:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.footer7-bike-list a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+  font-size: 20px;
+}
+
+.footer7-bike-list a:hover {
+  color: #bafd02;
+}
+
+.footer7-bike-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer7-bike-image {
+  width: 250px;
+  height: auto;
+}
+
+/* Section 4 - Contact */
+.footer7-contact p {
+  margin: 10px 0;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer7-contact i {
+  color: #fff;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    text-align: left;
+  }
+}
+/* ========================= */
+/* Responsive Footer Layout  */
+/* ========================= */
+
+/* Large Tablets and Small Laptops */
+@media (max-width: 1200px) {
+  .footer7-section.section1 { width: 30%; }
+  .footer7-section.section2 { width: 30%; }
+  .footer7-section.section3 { width: 30%; }
+  .footer7-section.section4 { width: 10%; }
+  .footer7-logo { width: 300px; }
+  .footer7-bike-image { width: 200px; }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .footer7-wrapper {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .footer7-section {
+    width: 100% !important;
+    text-align: left;
+  }
+  .footer7-logo { width: 250px; }
+  .footer7-bike-image { width: 180px; }
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+  .footer7-container {
+    padding: 15px;
+  }
+  .footer7-title {
+    font-size: 18px;
+  }
+  .footer7-links a,
+  .footer7-bike-list a,
+  .footer7-main-link,
+  .footer7-contact p {
+    font-size: 16px;
+  }
+  .footer7-socials a img {
+    width: 40px;
+    height: 40px;
+  }
+  .footer7-bike-image {
+    width: 150px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 576px) {
+  .footer7-wrapper {
+    gap: 20px;
+  }
+  .footer7-logo {
+    width: 200px;
+  }
+  .footer7-socials {
+    gap: 10px;
+  }
+  .footer7-socials a img {
+    width: 36px;
+    height: 36px;
+  }
+  .footer7-contact p {
+    font-size: 14px;
+  }
+}
